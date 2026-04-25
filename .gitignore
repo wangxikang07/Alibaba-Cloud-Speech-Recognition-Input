@@ -1,0 +1,19 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 构建产物
+build/
+dist/
+*.spec
+
+# 日志
+voice_input.log
+
+# 配置文件（包含用户凭证）
+config.json
+
+# 系统文件
+Thumbs.db
+.DS_Store

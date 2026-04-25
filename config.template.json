@@ -1,0 +1,12 @@
+{
+  "hotkey": "ctrl+alt+v",
+  "aliyun": {
+    "access_key_id": "你的AccessKey ID",
+    "access_key_secret": "你的AccessKey Secret",
+    "app_key": "你的阿里云智能语音交互AppKey"
+  },
+  "settings": {
+    "sound_enabled": true,
+    "input_device": null
+  }
+}
